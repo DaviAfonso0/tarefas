@@ -1,15 +1,56 @@
-# React + Vite
+# ✅ Tarefas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação de gerenciamento de tarefas feita com React.
 
-Currently, two official plugins are available:
+## 📋 Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Cadastrar tarefas
+- Marcar tarefas como completas
+- Favoritar tarefas
+- Deletar tarefas
+- Filtrar tarefas por: Todas, Completas e Favoritas
+- Dados persistidos no LocalStorage
 
-## React Compiler
+## 🛠️ Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-## Expanding the ESLint configuration
+- React
+- React Router DOM
+- Material UI (ícones)
+- Vite
+- CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Como rodar o projeto
+
+```bash
+# Clone o repositório
+git clone https://github.com/DaviAfonso0/tarefas.git
+
+# Entre na pasta
+cd tarefas
+
+# Instale as dependências
+npm install
+
+# Rode o projeto
+npm run dev
+```
+
+## 📁 Estrutura de pastas
+
+```
+src/
+├── componentes/
+│   ├── botao.jsx
+│   ├── Conteudo.jsx
+│   ├── header.jsx
+│   ├── sidebar.jsx
+│   ├── tarefas-mostrar.jsx
+│   ├── tarefas-pegar.jsx
+│   └── geral-css.css
+├── servico/
+│   └── tarefa.servico.js
+├── App.jsx
+├── App.css
+├── main.jsx
+└── index.css
+```
