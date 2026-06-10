@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root{
+    --cor-header: #534AB7;
+    --cor-sidebar: #FFFFFF;
+    --cor-main: #EEEDFE;
+    --cor-completa: #1D9E75;
+    --cor-favorita: gold;
+    --cor-lixeira: #f44336;
+
+    --font-principal:  "Inter", sans-serif;
+}
